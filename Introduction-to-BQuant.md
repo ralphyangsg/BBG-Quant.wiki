@@ -5,6 +5,13 @@
         Click the <span style="color: orange;">Run All</span> <img style="max-height: 1.5em; border: 1px solid orange;" src="../img/Controls/RunAll.png" /> button in the toolbar above to run the code in this notebook 
     </p>
 </div>
+<a></a>
+<div style="border-radius: 10px; border: 1px solid #0F9CF5; background-color: #232323; white-space: nowrap;">
+    <p style="margin-top: -10px; margin-bottom: 0px; margin-left: 10px; font-size: 1.15em; padding: 10px; overflow: hidden;">
+        <span style="color: orange; font-size: 2em;">&#9432;  </span>
+        Click the <span style="color: orange;">Run All</span> <img style="max-height: 1.5em; border: 1px solid orange;" src="../img/Controls/RunAll.png" /> button in the toolbar above to run the code in this notebook 
+    </p>
+</div>
 By the end of this document, you will be able to:
 1. Describe the different components of the BQuant Environment
 1. Navigate some of the basic functions of the BQuant window
