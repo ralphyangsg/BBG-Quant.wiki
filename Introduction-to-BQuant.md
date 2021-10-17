@@ -112,3 +112,51 @@ First, all the calculation and data processing is done at the server, meaning th
 
 Second, BQL handles several data munging processes that normally cause headaches for developers. For example, consider a scenario in which you need to analyze time series data for two datasets reported at different intervals - one set of data is reported on a daily basis while the other is reported weekly. Without BQL, you would need to write code to synchronize the timestamps before you could visualize the data. Thankfully, BQL handles discrepancies like these with minimal instruction from the user.
 
+<img style="margin: auto; max-width: 40%; height: auto;" src="https://i.postimg.cc/YS1GqDWf/CODE1.png">
+
+To find out more:
+
+BQL is an important tool to leverage as you develop in the BQuant environment, but its syntax can be complex. The more you use BQL, the more familiar it will become, so don't be shy! For more example code snippets see our <a href="../exampleroot/1a54e18169d24618afc2226346108fb4/0 Welcome.ipynb">BQL Function & Universe Guide</a> in the "BQL Resources" section of the Example Projects.
+<a id="intro-1-5"></a>
+<h1><span style="color: orange;">Python Libraries</span></h1>
+Python libraries are simply pre-written, reusable chunks of code stored in a separate file. You can write your own libraries if you wish, but more often you'll want to access libraries written by others to save yourself a lot of work. In the context of BQuant, you will use pre-built Python libraries for BQL requests, data analysis, visualizations, and more.
+
+To access a Python library, simply write `import <insert library name>`. When starting a new project, it's good to get into the habit of importing all the libraries you'll need for the entire project in your first Python cell.
+
+To find out more:
+
+Most open-source libraries will have documentation available online. The most common libraries you'll use in BQuant may include:
+   - <a href="../exampleroot/1a54e18169d24618afc2226346108fb4/0 Welcome.ipynb">bql</a> for retrieving data from Bloomberg
+   - [pandas](https://pandas.pydata.org/docs/) for manipulating DataFrames, spreadsheet-like data structures with rows and columns
+   - <a href="../exampleroot/341a99ff336b400695ccdd2b7212917d/0 Intro to ipydatagrid.ipynb">ipydatagrid</a> for displaying interactive tables in your apps
+   - [ipywidgets](https://ipywidgets.readthedocs.io/en/latest/) for creating interactive buttons, dropdowns, and other widgets
+   - <a href="../exampleroot/2f85317198594ff0a9f8bf6cb8898c3d/BQViz Basics.ipynb">bqviz</a> or a similar charting library to create stunning visualizations
+
+---
+<a id="project-flow"></a>
+<h1>BQuant Project Flow<br><span style="color: orange;">5-Step Process for Developing Your Projects</span></h1>
+
+Every project you develop in BQuant will follow the same basic 5-step process. Understanding the steps involved in development will help you build good programming habits and prevent you from getting lost in a sea of code as your projects become progressivly complex.
+
+### 1. Setup Environment
+First, import all the necessary libraries and create the BQL service object by calling `bq = bql.Service()`. While it's not required to import libraries at the top of the document, doing so will prevent you from trying to use a library before it's imported. Most Python developers import libraries at the top, so developing this habit will also make your code easier for others to understand. Avoid importing libraries you won't use. If you discover you need to import an additional library, simply add it to the first cell. Re-run this first cell if you add new libraries.
+
+### 2. Get Data from Bloomberg using BQL
+Once you have all the libraries your project needs, use BQL to fetch data from Bloomberg. This data will feed your analysis and populate any visualizations you create.
+
+### 3. Additional Data Munging (if necessary)
+Step 3 is not always necessary. It may be that the results of your BQL request are all that's needed to continue development. Occasionally, however, you may need to manipulate the DataFrame returned by BQL to reformat it before visualization or perform some additional analysis.
+
+### 4. User Interface & Visualizations
+A User Interface (UI) is what the end-user of your app will see. For some projects, the UI is just the Jupyter Notebook itself. For others, you may want the user to see a graphical display with charts, buttons, or other widgets while hiding the underlying code.
+
+### 5. Simplify, Document, & Publish
+Refactor any unnecessarily complex code. Finalize your project with code comments and Markdown cells to help others understand your project. Publish your app to your Terminal Launchpad or share with others at your firm.
+
+---
+<a id="first-app"></a>
+<h1>Run Your First App!<br><span style="color: orange;">Build & Run a Simple Dashboard</span></h1>
+
+<img style="margin: auto; max-width: 40%; height: auto;" src="https://i.postimg.cc/sDd2143T/CODE2.png">
+
+<img style="margin: auto; max-width: 40%; height: auto;" src="https://i.postimg.cc/7P7HvJS0/CODE3.png">
