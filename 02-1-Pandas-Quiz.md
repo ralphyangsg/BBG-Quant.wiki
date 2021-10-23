@@ -1,9 +1,8 @@
-https://docs.google.com/spreadsheets/d/1o4d82RZmM60yoczVog8002fexHGckTbyli1pfH2dHCM/edit?usp=sharing
+[pandas_practice](https://docs.google.com/spreadsheets/d/1o4d82RZmM60yoczVog8002fexHGckTbyli1pfH2dHCM/edit?usp=sharing)
 
-https://docs.google.com/spreadsheets/d/1Ov5Z4o32_JAMfMjfqM-tQR48cCDkTAEiBagxGwhGQJs/edit?usp=sharing
+[final_df](https://docs.google.com/spreadsheets/d/1Ov5Z4o32_JAMfMjfqM-tQR48cCDkTAEiBagxGwhGQJs/edit?usp=sharing)
 
 ### 1. Create a pandas dataframe off of the list below, one column should be called ticker and the other price:
-
 ```
 lst = [['AAPL', 130], ['TSLA', 720], 
        ['IBM', 140], ['COIN', 290]]
