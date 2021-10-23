@@ -1,18 +1,4 @@
-Take Your First Steps in the Environment
-(25-min Read)
-By the end of this document, you will be able to:
-### Contents
-- [The Components of BQuant](#component-intro)
-    - [The Jupyter Notebook](#intro-1-1)
-    - [Python](#intro-1-2)
-    - [Markdown & HTML](#intro-1-3)
-    - [Bloomberg Query Language (BQL)](#intro-1-4)
-    - [Python Libraries](#intro-1-5)
-- [BQuant Project Flow](#project-flow)
-- [Run Your First App](#first-app)
 
-<a href="../Welcome.ipynb#welcome-top">&larr; Back to the Welcome Page</a>&emsp; | &emsp;
-<a href="2 Python Basics.ipynb">Continue to Boot Camp: Python Basics &rarr;</a>
 
 Describe the different components of the BQuant Environment
 Navigate some of the basic functions of the BQuant window
